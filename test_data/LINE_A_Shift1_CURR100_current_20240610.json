@@ -1,0 +1,3002 @@
+[
+  {
+    "timestamp": "2024-06-10T08:00:00",
+    "device_id": "CURR100",
+    "value": 25.21,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:01",
+    "device_id": "CURR100",
+    "value": 20.66,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:02",
+    "device_id": "CURR100",
+    "value": 23.32,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:03",
+    "device_id": "CURR100",
+    "value": 26.86,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:04",
+    "device_id": "CURR100",
+    "value": 24.23,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:05",
+    "device_id": "CURR100",
+    "value": 24.53,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:06",
+    "device_id": "CURR100",
+    "value": 25.57,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:07",
+    "device_id": "CURR100",
+    "value": 23.09,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:08",
+    "device_id": "CURR100",
+    "value": 24.24,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:09",
+    "device_id": "CURR100",
+    "value": 25.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:10",
+    "device_id": "CURR100",
+    "value": 22.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:11",
+    "device_id": "CURR100",
+    "value": 22.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:12",
+    "device_id": "CURR100",
+    "value": 25.69,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:13",
+    "device_id": "CURR100",
+    "value": 24.65,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:14",
+    "device_id": "CURR100",
+    "value": 27.64,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:15",
+    "device_id": "CURR100",
+    "value": 25.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:16",
+    "device_id": "CURR100",
+    "value": 26.01,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:17",
+    "device_id": "CURR100",
+    "value": 19.42,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:18",
+    "device_id": "CURR100",
+    "value": 25.25,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:19",
+    "device_id": "CURR100",
+    "value": 28.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:20",
+    "device_id": "CURR100",
+    "value": 26.94,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:21",
+    "device_id": "CURR100",
+    "value": 29.63,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:22",
+    "device_id": "CURR100",
+    "value": 23.11,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:23",
+    "device_id": "CURR100",
+    "value": 26.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:24",
+    "device_id": "CURR100",
+    "value": 20.8,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:25",
+    "device_id": "CURR100",
+    "value": 33.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:26",
+    "device_id": "CURR100",
+    "value": 23.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:27",
+    "device_id": "CURR100",
+    "value": 26.51,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:28",
+    "device_id": "CURR100",
+    "value": 25.4,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:29",
+    "device_id": "CURR100",
+    "value": 18.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:30",
+    "device_id": "CURR100",
+    "value": 25.88,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:31",
+    "device_id": "CURR100",
+    "value": 24.09,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:32",
+    "device_id": "CURR100",
+    "value": 19.49,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:33",
+    "device_id": "CURR100",
+    "value": 21.35,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:34",
+    "device_id": "CURR100",
+    "value": 23.72,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:35",
+    "device_id": "CURR100",
+    "value": 27.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:36",
+    "device_id": "CURR100",
+    "value": 25.55,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:37",
+    "device_id": "CURR100",
+    "value": 30.94,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:38",
+    "device_id": "CURR100",
+    "value": 23.4,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:39",
+    "device_id": "CURR100",
+    "value": 21.94,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:40",
+    "device_id": "CURR100",
+    "value": 26.34,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:41",
+    "device_id": "CURR100",
+    "value": 25.64,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:42",
+    "device_id": "CURR100",
+    "value": 26.4,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:43",
+    "device_id": "CURR100",
+    "value": 21.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:44",
+    "device_id": "CURR100",
+    "value": 27.09,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:45",
+    "device_id": "CURR100",
+    "value": 26.82,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:46",
+    "device_id": "CURR100",
+    "value": 23.91,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:47",
+    "device_id": "CURR100",
+    "value": 20.59,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:48",
+    "device_id": "CURR100",
+    "value": 28.41,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:49",
+    "device_id": "CURR100",
+    "value": 32.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:50",
+    "device_id": "CURR100",
+    "value": 28.58,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:51",
+    "device_id": "CURR100",
+    "value": 26.88,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:52",
+    "device_id": "CURR100",
+    "value": 29.78,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:53",
+    "device_id": "CURR100",
+    "value": 23.25,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:54",
+    "device_id": "CURR100",
+    "value": 28.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:55",
+    "device_id": "CURR100",
+    "value": 29.26,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:56",
+    "device_id": "CURR100",
+    "value": 26.74,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:57",
+    "device_id": "CURR100",
+    "value": 27.16,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:58",
+    "device_id": "CURR100",
+    "value": 23.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:00:59",
+    "device_id": "CURR100",
+    "value": 24.67,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:00",
+    "device_id": "CURR100",
+    "value": 20.03,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:01",
+    "device_id": "CURR100",
+    "value": 26.86,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:02",
+    "device_id": "CURR100",
+    "value": 18.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:03",
+    "device_id": "CURR100",
+    "value": 25.93,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:04",
+    "device_id": "CURR100",
+    "value": 27.62,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:05",
+    "device_id": "CURR100",
+    "value": 26.58,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:06",
+    "device_id": "CURR100",
+    "value": 24.24,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:07",
+    "device_id": "CURR100",
+    "value": 23.39,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:08",
+    "device_id": "CURR100",
+    "value": 22.12,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:09",
+    "device_id": "CURR100",
+    "value": 19.76,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:10",
+    "device_id": "CURR100",
+    "value": 30.19,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:11",
+    "device_id": "CURR100",
+    "value": 22.52,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:12",
+    "device_id": "CURR100",
+    "value": 27.92,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:13",
+    "device_id": "CURR100",
+    "value": 22.83,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:14",
+    "device_id": "CURR100",
+    "value": 26.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:15",
+    "device_id": "CURR100",
+    "value": 23.33,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:16",
+    "device_id": "CURR100",
+    "value": 21.78,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:17",
+    "device_id": "CURR100",
+    "value": 26.44,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:18",
+    "device_id": "CURR100",
+    "value": 22.96,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:19",
+    "device_id": "CURR100",
+    "value": 24.2,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:20",
+    "device_id": "CURR100",
+    "value": 24.51,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:21",
+    "device_id": "CURR100",
+    "value": 24.2,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:22",
+    "device_id": "CURR100",
+    "value": 26.67,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:23",
+    "device_id": "CURR100",
+    "value": 30.24,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:24",
+    "device_id": "CURR100",
+    "value": 26.23,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:25",
+    "device_id": "CURR100",
+    "value": 28.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:26",
+    "device_id": "CURR100",
+    "value": 21.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:27",
+    "device_id": "CURR100",
+    "value": 27.67,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:28",
+    "device_id": "CURR100",
+    "value": 22.46,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:29",
+    "device_id": "CURR100",
+    "value": 28.42,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:30",
+    "device_id": "CURR100",
+    "value": 26.23,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:31",
+    "device_id": "CURR100",
+    "value": 27.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:32",
+    "device_id": "CURR100",
+    "value": 22.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:33",
+    "device_id": "CURR100",
+    "value": 24.59,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:34",
+    "device_id": "CURR100",
+    "value": 21.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:35",
+    "device_id": "CURR100",
+    "value": 24.58,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:36",
+    "device_id": "CURR100",
+    "value": 28.96,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:37",
+    "device_id": "CURR100",
+    "value": 25.55,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:38",
+    "device_id": "CURR100",
+    "value": 23.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:39",
+    "device_id": "CURR100",
+    "value": 26.1,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:40",
+    "device_id": "CURR100",
+    "value": 26.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:41",
+    "device_id": "CURR100",
+    "value": 25.3,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:42",
+    "device_id": "CURR100",
+    "value": 31.83,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:43",
+    "device_id": "CURR100",
+    "value": 33.6,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:44",
+    "device_id": "CURR100",
+    "value": 27.01,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:45",
+    "device_id": "CURR100",
+    "value": 25.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:46",
+    "device_id": "CURR100",
+    "value": 20.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:47",
+    "device_id": "CURR100",
+    "value": 27.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:48",
+    "device_id": "CURR100",
+    "value": 23.82,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:49",
+    "device_id": "CURR100",
+    "value": 30.99,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:50",
+    "device_id": "CURR100",
+    "value": 22.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:51",
+    "device_id": "CURR100",
+    "value": 22.39,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:52",
+    "device_id": "CURR100",
+    "value": 25.2,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:53",
+    "device_id": "CURR100",
+    "value": 27.12,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:54",
+    "device_id": "CURR100",
+    "value": 25.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:55",
+    "device_id": "CURR100",
+    "value": 22.77,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:56",
+    "device_id": "CURR100",
+    "value": 24.14,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:57",
+    "device_id": "CURR100",
+    "value": 23.09,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:58",
+    "device_id": "CURR100",
+    "value": 21.77,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:01:59",
+    "device_id": "CURR100",
+    "value": 25.57,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:00",
+    "device_id": "CURR100",
+    "value": 27.51,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:01",
+    "device_id": "CURR100",
+    "value": 30.04,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:02",
+    "device_id": "CURR100",
+    "value": 25.26,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:03",
+    "device_id": "CURR100",
+    "value": 26.85,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:04",
+    "device_id": "CURR100",
+    "value": 26.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:05",
+    "device_id": "CURR100",
+    "value": 27.41,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:06",
+    "device_id": "CURR100",
+    "value": 24.42,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:07",
+    "device_id": "CURR100",
+    "value": 21.5,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:08",
+    "device_id": "CURR100",
+    "value": 24.31,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:09",
+    "device_id": "CURR100",
+    "value": 28.84,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:10",
+    "device_id": "CURR100",
+    "value": 24.78,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:11",
+    "device_id": "CURR100",
+    "value": 28.52,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:12",
+    "device_id": "CURR100",
+    "value": 19.69,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:13",
+    "device_id": "CURR100",
+    "value": 28.07,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:14",
+    "device_id": "CURR100",
+    "value": 21.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:15",
+    "device_id": "CURR100",
+    "value": 21.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:16",
+    "device_id": "CURR100",
+    "value": 25.48,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:17",
+    "device_id": "CURR100",
+    "value": 17.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:18",
+    "device_id": "CURR100",
+    "value": 24.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:19",
+    "device_id": "CURR100",
+    "value": 18.96,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:20",
+    "device_id": "CURR100",
+    "value": 23.35,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:21",
+    "device_id": "CURR100",
+    "value": 24.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:22",
+    "device_id": "CURR100",
+    "value": 23.35,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:23",
+    "device_id": "CURR100",
+    "value": 29.21,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:24",
+    "device_id": "CURR100",
+    "value": 28.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:25",
+    "device_id": "CURR100",
+    "value": 30.94,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:26",
+    "device_id": "CURR100",
+    "value": 33.02,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:27",
+    "device_id": "CURR100",
+    "value": 29.78,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:28",
+    "device_id": "CURR100",
+    "value": 26.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:29",
+    "device_id": "CURR100",
+    "value": 21.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:30",
+    "device_id": "CURR100",
+    "value": 30.21,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:31",
+    "device_id": "CURR100",
+    "value": 29.03,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:32",
+    "device_id": "CURR100",
+    "value": 23.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:33",
+    "device_id": "CURR100",
+    "value": 25.59,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:34",
+    "device_id": "CURR100",
+    "value": 21.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:35",
+    "device_id": "CURR100",
+    "value": 24.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:36",
+    "device_id": "CURR100",
+    "value": 20.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:37",
+    "device_id": "CURR100",
+    "value": 24.81,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:38",
+    "device_id": "CURR100",
+    "value": 21.88,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:39",
+    "device_id": "CURR100",
+    "value": 22.74,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:40",
+    "device_id": "CURR100",
+    "value": 25.55,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:41",
+    "device_id": "CURR100",
+    "value": 25.23,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:42",
+    "device_id": "CURR100",
+    "value": 25.79,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:43",
+    "device_id": "CURR100",
+    "value": 27.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:44",
+    "device_id": "CURR100",
+    "value": 25.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:45",
+    "device_id": "CURR100",
+    "value": 26.51,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:46",
+    "device_id": "CURR100",
+    "value": 24.7,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:47",
+    "device_id": "CURR100",
+    "value": 27.53,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:48",
+    "device_id": "CURR100",
+    "value": 25.92,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:49",
+    "device_id": "CURR100",
+    "value": 23.31,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:50",
+    "device_id": "CURR100",
+    "value": 23.53,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:51",
+    "device_id": "CURR100",
+    "value": 26.8,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:52",
+    "device_id": "CURR100",
+    "value": 23.32,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:53",
+    "device_id": "CURR100",
+    "value": 26.39,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:54",
+    "device_id": "CURR100",
+    "value": 28.12,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:55",
+    "device_id": "CURR100",
+    "value": 28.49,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:56",
+    "device_id": "CURR100",
+    "value": 24.49,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:57",
+    "device_id": "CURR100",
+    "value": 23.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:58",
+    "device_id": "CURR100",
+    "value": 26.1,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:02:59",
+    "device_id": "CURR100",
+    "value": 24.15,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:00",
+    "device_id": "CURR100",
+    "value": 23.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:01",
+    "device_id": "CURR100",
+    "value": 27.55,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:02",
+    "device_id": "CURR100",
+    "value": 25.59,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:03",
+    "device_id": "CURR100",
+    "value": 25.76,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:04",
+    "device_id": "CURR100",
+    "value": 28.42,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:05",
+    "device_id": "CURR100",
+    "value": 27.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:06",
+    "device_id": "CURR100",
+    "value": 20.42,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:07",
+    "device_id": "CURR100",
+    "value": 22.54,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:08",
+    "device_id": "CURR100",
+    "value": 27.73,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:09",
+    "device_id": "CURR100",
+    "value": 31.41,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:10",
+    "device_id": "CURR100",
+    "value": 22.34,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:11",
+    "device_id": "CURR100",
+    "value": 26.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:12",
+    "device_id": "CURR100",
+    "value": 28.81,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:13",
+    "device_id": "CURR100",
+    "value": 27.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:14",
+    "device_id": "CURR100",
+    "value": 22.54,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:15",
+    "device_id": "CURR100",
+    "value": 28.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:16",
+    "device_id": "CURR100",
+    "value": 25.22,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:17",
+    "device_id": "CURR100",
+    "value": 23.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:18",
+    "device_id": "CURR100",
+    "value": 28.03,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:19",
+    "device_id": "CURR100",
+    "value": 25.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:20",
+    "device_id": "CURR100",
+    "value": 25.39,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:21",
+    "device_id": "CURR100",
+    "value": 22.52,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:22",
+    "device_id": "CURR100",
+    "value": 22.78,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:23",
+    "device_id": "CURR100",
+    "value": 23.53,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:24",
+    "device_id": "CURR100",
+    "value": 26.57,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:25",
+    "device_id": "CURR100",
+    "value": 26.24,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:26",
+    "device_id": "CURR100",
+    "value": 20.1,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:27",
+    "device_id": "CURR100",
+    "value": 27.49,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:28",
+    "device_id": "CURR100",
+    "value": 29.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:29",
+    "device_id": "CURR100",
+    "value": 25.14,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:30",
+    "device_id": "CURR100",
+    "value": 23.19,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:31",
+    "device_id": "CURR100",
+    "value": 27.82,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:32",
+    "device_id": "CURR100",
+    "value": 27.39,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:33",
+    "device_id": "CURR100",
+    "value": 21.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:34",
+    "device_id": "CURR100",
+    "value": 20.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:35",
+    "device_id": "CURR100",
+    "value": 27.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:36",
+    "device_id": "CURR100",
+    "value": 27.85,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:37",
+    "device_id": "CURR100",
+    "value": 23.11,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:38",
+    "device_id": "CURR100",
+    "value": 26.31,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:39",
+    "device_id": "CURR100",
+    "value": 24.8,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:40",
+    "device_id": "CURR100",
+    "value": 30.69,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:41",
+    "device_id": "CURR100",
+    "value": 28.4,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:42",
+    "device_id": "CURR100",
+    "value": 25.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:43",
+    "device_id": "CURR100",
+    "value": 25.2,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:44",
+    "device_id": "CURR100",
+    "value": 27.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:45",
+    "device_id": "CURR100",
+    "value": 29.05,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:46",
+    "device_id": "CURR100",
+    "value": 28.47,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:47",
+    "device_id": "CURR100",
+    "value": 28.2,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:48",
+    "device_id": "CURR100",
+    "value": 17.14,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:49",
+    "device_id": "CURR100",
+    "value": 23.12,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:50",
+    "device_id": "CURR100",
+    "value": 23.63,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:51",
+    "device_id": "CURR100",
+    "value": 27.51,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:52",
+    "device_id": "CURR100",
+    "value": 27.91,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:53",
+    "device_id": "CURR100",
+    "value": 26.03,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:54",
+    "device_id": "CURR100",
+    "value": 25.81,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:55",
+    "device_id": "CURR100",
+    "value": 28.87,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:56",
+    "device_id": "CURR100",
+    "value": 23.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:57",
+    "device_id": "CURR100",
+    "value": 21.93,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:58",
+    "device_id": "CURR100",
+    "value": 30.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:03:59",
+    "device_id": "CURR100",
+    "value": 24.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:00",
+    "device_id": "CURR100",
+    "value": 28.26,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:01",
+    "device_id": "CURR100",
+    "value": 24.38,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:02",
+    "device_id": "CURR100",
+    "value": 24.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:03",
+    "device_id": "CURR100",
+    "value": 21.88,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:04",
+    "device_id": "CURR100",
+    "value": 26.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:05",
+    "device_id": "CURR100",
+    "value": 23.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:06",
+    "device_id": "CURR100",
+    "value": 21.32,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:07",
+    "device_id": "CURR100",
+    "value": 21.6,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:08",
+    "device_id": "CURR100",
+    "value": 31.72,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:09",
+    "device_id": "CURR100",
+    "value": 28.44,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:10",
+    "device_id": "CURR100",
+    "value": 20.94,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:11",
+    "device_id": "CURR100",
+    "value": 28.86,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:12",
+    "device_id": "CURR100",
+    "value": 22.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:13",
+    "device_id": "CURR100",
+    "value": 23.44,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:14",
+    "device_id": "CURR100",
+    "value": 24.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:15",
+    "device_id": "CURR100",
+    "value": 23.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:16",
+    "device_id": "CURR100",
+    "value": 18.8,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:17",
+    "device_id": "CURR100",
+    "value": 30.95,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:18",
+    "device_id": "CURR100",
+    "value": 21.48,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:19",
+    "device_id": "CURR100",
+    "value": 23.29,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:20",
+    "device_id": "CURR100",
+    "value": 26.38,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:21",
+    "device_id": "CURR100",
+    "value": 20.64,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:22",
+    "device_id": "CURR100",
+    "value": 26.26,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:23",
+    "device_id": "CURR100",
+    "value": 23.21,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:24",
+    "device_id": "CURR100",
+    "value": 22.54,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:25",
+    "device_id": "CURR100",
+    "value": 20.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:26",
+    "device_id": "CURR100",
+    "value": 26.48,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:27",
+    "device_id": "CURR100",
+    "value": 29.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:28",
+    "device_id": "CURR100",
+    "value": 27.48,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:29",
+    "device_id": "CURR100",
+    "value": 24.59,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:30",
+    "device_id": "CURR100",
+    "value": 27.48,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:31",
+    "device_id": "CURR100",
+    "value": 26.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:32",
+    "device_id": "CURR100",
+    "value": 23.63,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:33",
+    "device_id": "CURR100",
+    "value": 25.65,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:34",
+    "device_id": "CURR100",
+    "value": 20.01,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:35",
+    "device_id": "CURR100",
+    "value": 26.02,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:36",
+    "device_id": "CURR100",
+    "value": 24.38,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:37",
+    "device_id": "CURR100",
+    "value": 22.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:38",
+    "device_id": "CURR100",
+    "value": 25.57,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:39",
+    "device_id": "CURR100",
+    "value": 26.24,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:40",
+    "device_id": "CURR100",
+    "value": 26.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:41",
+    "device_id": "CURR100",
+    "value": 27.34,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:42",
+    "device_id": "CURR100",
+    "value": 26.4,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:43",
+    "device_id": "CURR100",
+    "value": 24.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:44",
+    "device_id": "CURR100",
+    "value": 24.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:45",
+    "device_id": "CURR100",
+    "value": 21.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:46",
+    "device_id": "CURR100",
+    "value": 16.99,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:47",
+    "device_id": "CURR100",
+    "value": 26.03,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:48",
+    "device_id": "CURR100",
+    "value": 29.07,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:49",
+    "device_id": "CURR100",
+    "value": 27.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:50",
+    "device_id": "CURR100",
+    "value": 26.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:51",
+    "device_id": "CURR100",
+    "value": 21.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:52",
+    "device_id": "CURR100",
+    "value": 27.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:53",
+    "device_id": "CURR100",
+    "value": 23.84,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:54",
+    "device_id": "CURR100",
+    "value": 25.94,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:55",
+    "device_id": "CURR100",
+    "value": 28.16,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:56",
+    "device_id": "CURR100",
+    "value": 28.56,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:57",
+    "device_id": "CURR100",
+    "value": 27.62,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:58",
+    "device_id": "CURR100",
+    "value": 22.59,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:04:59",
+    "device_id": "CURR100",
+    "value": 23.45,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:00",
+    "device_id": "CURR100",
+    "value": 25.33,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:01",
+    "device_id": "CURR100",
+    "value": 28.83,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:02",
+    "device_id": "CURR100",
+    "value": 29.87,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:03",
+    "device_id": "CURR100",
+    "value": 25.45,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:04",
+    "device_id": "CURR100",
+    "value": 25.32,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:05",
+    "device_id": "CURR100",
+    "value": 28.39,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:06",
+    "device_id": "CURR100",
+    "value": 27.57,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:07",
+    "device_id": "CURR100",
+    "value": 25.4,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:08",
+    "device_id": "CURR100",
+    "value": 24.77,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:09",
+    "device_id": "CURR100",
+    "value": 22.36,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:10",
+    "device_id": "CURR100",
+    "value": 27.56,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:11",
+    "device_id": "CURR100",
+    "value": 24.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:12",
+    "device_id": "CURR100",
+    "value": 23.2,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:13",
+    "device_id": "CURR100",
+    "value": 25.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:14",
+    "device_id": "CURR100",
+    "value": 23.82,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:15",
+    "device_id": "CURR100",
+    "value": 22.79,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:16",
+    "device_id": "CURR100",
+    "value": 25.72,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:17",
+    "device_id": "CURR100",
+    "value": 29.58,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:18",
+    "device_id": "CURR100",
+    "value": 28.98,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:19",
+    "device_id": "CURR100",
+    "value": 24.06,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:20",
+    "device_id": "CURR100",
+    "value": 32.61,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:21",
+    "device_id": "CURR100",
+    "value": 23.23,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:22",
+    "device_id": "CURR100",
+    "value": 27.31,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:23",
+    "device_id": "CURR100",
+    "value": 23.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:24",
+    "device_id": "CURR100",
+    "value": 26.79,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:25",
+    "device_id": "CURR100",
+    "value": 24.15,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:26",
+    "device_id": "CURR100",
+    "value": 23.11,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:27",
+    "device_id": "CURR100",
+    "value": 27.66,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:28",
+    "device_id": "CURR100",
+    "value": 27.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:29",
+    "device_id": "CURR100",
+    "value": 26.44,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:30",
+    "device_id": "CURR100",
+    "value": 24.39,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:31",
+    "device_id": "CURR100",
+    "value": 34.19,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:32",
+    "device_id": "CURR100",
+    "value": 25.19,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:33",
+    "device_id": "CURR100",
+    "value": 29.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:34",
+    "device_id": "CURR100",
+    "value": 18.57,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:35",
+    "device_id": "CURR100",
+    "value": 24.76,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:36",
+    "device_id": "CURR100",
+    "value": 24.36,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:37",
+    "device_id": "CURR100",
+    "value": 26.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:38",
+    "device_id": "CURR100",
+    "value": 26.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:39",
+    "device_id": "CURR100",
+    "value": 21.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:40",
+    "device_id": "CURR100",
+    "value": 29.47,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:41",
+    "device_id": "CURR100",
+    "value": 23.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:42",
+    "device_id": "CURR100",
+    "value": 26.82,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:43",
+    "device_id": "CURR100",
+    "value": 27.41,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:44",
+    "device_id": "CURR100",
+    "value": 21.22,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:45",
+    "device_id": "CURR100",
+    "value": 24.05,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:46",
+    "device_id": "CURR100",
+    "value": 21.03,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:47",
+    "device_id": "CURR100",
+    "value": 19.89,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:48",
+    "device_id": "CURR100",
+    "value": 24.85,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:49",
+    "device_id": "CURR100",
+    "value": 30.16,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:50",
+    "device_id": "CURR100",
+    "value": 24.29,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:51",
+    "device_id": "CURR100",
+    "value": 23.29,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:52",
+    "device_id": "CURR100",
+    "value": 22.46,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:53",
+    "device_id": "CURR100",
+    "value": 24.8,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:54",
+    "device_id": "CURR100",
+    "value": 20.64,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:55",
+    "device_id": "CURR100",
+    "value": 26.09,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:56",
+    "device_id": "CURR100",
+    "value": 18.53,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:57",
+    "device_id": "CURR100",
+    "value": 28.69,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:58",
+    "device_id": "CURR100",
+    "value": 30.0,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:05:59",
+    "device_id": "CURR100",
+    "value": 24.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:00",
+    "device_id": "CURR100",
+    "value": 23.14,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:01",
+    "device_id": "CURR100",
+    "value": 21.91,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:02",
+    "device_id": "CURR100",
+    "value": 29.26,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:03",
+    "device_id": "CURR100",
+    "value": 27.53,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:04",
+    "device_id": "CURR100",
+    "value": 23.3,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:05",
+    "device_id": "CURR100",
+    "value": 26.83,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:06",
+    "device_id": "CURR100",
+    "value": 23.87,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:07",
+    "device_id": "CURR100",
+    "value": 24.13,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:08",
+    "device_id": "CURR100",
+    "value": 24.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:09",
+    "device_id": "CURR100",
+    "value": 27.15,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:10",
+    "device_id": "CURR100",
+    "value": 23.8,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:11",
+    "device_id": "CURR100",
+    "value": 25.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:12",
+    "device_id": "CURR100",
+    "value": 25.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:13",
+    "device_id": "CURR100",
+    "value": 28.54,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:14",
+    "device_id": "CURR100",
+    "value": 20.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:15",
+    "device_id": "CURR100",
+    "value": 27.14,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:16",
+    "device_id": "CURR100",
+    "value": 21.05,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:17",
+    "device_id": "CURR100",
+    "value": 27.36,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:18",
+    "device_id": "CURR100",
+    "value": 25.72,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:19",
+    "device_id": "CURR100",
+    "value": 23.99,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:20",
+    "device_id": "CURR100",
+    "value": 29.53,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:21",
+    "device_id": "CURR100",
+    "value": 28.31,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:22",
+    "device_id": "CURR100",
+    "value": 24.07,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:23",
+    "device_id": "CURR100",
+    "value": 27.02,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:24",
+    "device_id": "CURR100",
+    "value": 24.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:25",
+    "device_id": "CURR100",
+    "value": 25.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:26",
+    "device_id": "CURR100",
+    "value": 25.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:27",
+    "device_id": "CURR100",
+    "value": 19.67,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:28",
+    "device_id": "CURR100",
+    "value": 26.44,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:29",
+    "device_id": "CURR100",
+    "value": 22.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:30",
+    "device_id": "CURR100",
+    "value": 28.11,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:31",
+    "device_id": "CURR100",
+    "value": 26.66,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:32",
+    "device_id": "CURR100",
+    "value": 24.98,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:33",
+    "device_id": "CURR100",
+    "value": 25.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:34",
+    "device_id": "CURR100",
+    "value": 19.76,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:35",
+    "device_id": "CURR100",
+    "value": 20.91,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:36",
+    "device_id": "CURR100",
+    "value": 23.43,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:37",
+    "device_id": "CURR100",
+    "value": 26.57,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:38",
+    "device_id": "CURR100",
+    "value": 26.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:39",
+    "device_id": "CURR100",
+    "value": 25.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:40",
+    "device_id": "CURR100",
+    "value": 26.35,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:41",
+    "device_id": "CURR100",
+    "value": 19.65,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:42",
+    "device_id": "CURR100",
+    "value": 20.11,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:43",
+    "device_id": "CURR100",
+    "value": 21.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:44",
+    "device_id": "CURR100",
+    "value": 23.46,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:45",
+    "device_id": "CURR100",
+    "value": 22.46,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:46",
+    "device_id": "CURR100",
+    "value": 25.2,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:47",
+    "device_id": "CURR100",
+    "value": 23.36,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:48",
+    "device_id": "CURR100",
+    "value": 22.29,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:49",
+    "device_id": "CURR100",
+    "value": 23.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:50",
+    "device_id": "CURR100",
+    "value": 25.62,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:51",
+    "device_id": "CURR100",
+    "value": 25.76,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:52",
+    "device_id": "CURR100",
+    "value": 27.7,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:53",
+    "device_id": "CURR100",
+    "value": 26.69,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:54",
+    "device_id": "CURR100",
+    "value": 24.16,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:55",
+    "device_id": "CURR100",
+    "value": 24.28,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:56",
+    "device_id": "CURR100",
+    "value": 25.05,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:57",
+    "device_id": "CURR100",
+    "value": 23.58,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:58",
+    "device_id": "CURR100",
+    "value": 22.67,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:06:59",
+    "device_id": "CURR100",
+    "value": 27.27,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:00",
+    "device_id": "CURR100",
+    "value": 28.79,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:01",
+    "device_id": "CURR100",
+    "value": 23.09,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:02",
+    "device_id": "CURR100",
+    "value": 23.22,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:03",
+    "device_id": "CURR100",
+    "value": 29.23,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:04",
+    "device_id": "CURR100",
+    "value": 20.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:05",
+    "device_id": "CURR100",
+    "value": 23.36,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:06",
+    "device_id": "CURR100",
+    "value": 22.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:07",
+    "device_id": "CURR100",
+    "value": 25.13,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:08",
+    "device_id": "CURR100",
+    "value": 29.76,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:09",
+    "device_id": "CURR100",
+    "value": 20.99,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:10",
+    "device_id": "CURR100",
+    "value": 23.7,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:11",
+    "device_id": "CURR100",
+    "value": 23.95,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:12",
+    "device_id": "CURR100",
+    "value": 23.52,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:13",
+    "device_id": "CURR100",
+    "value": 26.71,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:14",
+    "device_id": "CURR100",
+    "value": 30.9,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:15",
+    "device_id": "CURR100",
+    "value": 30.59,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:16",
+    "device_id": "CURR100",
+    "value": 24.93,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:17",
+    "device_id": "CURR100",
+    "value": 25.13,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:18",
+    "device_id": "CURR100",
+    "value": 23.92,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:19",
+    "device_id": "CURR100",
+    "value": 25.88,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:20",
+    "device_id": "CURR100",
+    "value": 28.58,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:21",
+    "device_id": "CURR100",
+    "value": 28.04,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:22",
+    "device_id": "CURR100",
+    "value": 20.29,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:23",
+    "device_id": "CURR100",
+    "value": 23.74,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:24",
+    "device_id": "CURR100",
+    "value": 25.86,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:25",
+    "device_id": "CURR100",
+    "value": 24.6,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:26",
+    "device_id": "CURR100",
+    "value": 22.32,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:27",
+    "device_id": "CURR100",
+    "value": 22.97,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:28",
+    "device_id": "CURR100",
+    "value": 26.93,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:29",
+    "device_id": "CURR100",
+    "value": 22.18,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:30",
+    "device_id": "CURR100",
+    "value": 24.37,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:31",
+    "device_id": "CURR100",
+    "value": 28.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:32",
+    "device_id": "CURR100",
+    "value": 26.77,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:33",
+    "device_id": "CURR100",
+    "value": 21.14,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:34",
+    "device_id": "CURR100",
+    "value": 23.87,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:35",
+    "device_id": "CURR100",
+    "value": 24.36,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:36",
+    "device_id": "CURR100",
+    "value": 29.8,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:37",
+    "device_id": "CURR100",
+    "value": 30.08,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:38",
+    "device_id": "CURR100",
+    "value": 25.06,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:39",
+    "device_id": "CURR100",
+    "value": 20.85,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:40",
+    "device_id": "CURR100",
+    "value": 22.6,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:41",
+    "device_id": "CURR100",
+    "value": 26.93,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:42",
+    "device_id": "CURR100",
+    "value": 24.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:43",
+    "device_id": "CURR100",
+    "value": 22.91,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:44",
+    "device_id": "CURR100",
+    "value": 23.72,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:45",
+    "device_id": "CURR100",
+    "value": 27.32,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:46",
+    "device_id": "CURR100",
+    "value": 21.35,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:47",
+    "device_id": "CURR100",
+    "value": 24.84,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:48",
+    "device_id": "CURR100",
+    "value": 27.63,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:49",
+    "device_id": "CURR100",
+    "value": 31.62,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:50",
+    "device_id": "CURR100",
+    "value": 27.48,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:51",
+    "device_id": "CURR100",
+    "value": 28.35,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:52",
+    "device_id": "CURR100",
+    "value": 21.77,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:53",
+    "device_id": "CURR100",
+    "value": 26.58,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:54",
+    "device_id": "CURR100",
+    "value": 29.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:55",
+    "device_id": "CURR100",
+    "value": 21.33,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:56",
+    "device_id": "CURR100",
+    "value": 25.83,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:57",
+    "device_id": "CURR100",
+    "value": 27.7,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:58",
+    "device_id": "CURR100",
+    "value": 23.6,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:07:59",
+    "device_id": "CURR100",
+    "value": 20.75,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:00",
+    "device_id": "CURR100",
+    "value": 23.94,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:01",
+    "device_id": "CURR100",
+    "value": 24.03,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:02",
+    "device_id": "CURR100",
+    "value": 20.13,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:03",
+    "device_id": "CURR100",
+    "value": 21.15,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:04",
+    "device_id": "CURR100",
+    "value": 22.79,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:05",
+    "device_id": "CURR100",
+    "value": 25.48,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:06",
+    "device_id": "CURR100",
+    "value": 20.51,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:07",
+    "device_id": "CURR100",
+    "value": 30.29,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:08",
+    "device_id": "CURR100",
+    "value": 23.74,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:09",
+    "device_id": "CURR100",
+    "value": 20.79,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:10",
+    "device_id": "CURR100",
+    "value": 26.62,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:11",
+    "device_id": "CURR100",
+    "value": 27.17,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:12",
+    "device_id": "CURR100",
+    "value": 19.61,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:13",
+    "device_id": "CURR100",
+    "value": 17.86,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:14",
+    "device_id": "CURR100",
+    "value": 25.68,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:15",
+    "device_id": "CURR100",
+    "value": 29.56,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:16",
+    "device_id": "CURR100",
+    "value": 26.02,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:17",
+    "device_id": "CURR100",
+    "value": 27.88,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:18",
+    "device_id": "CURR100",
+    "value": 23.65,
+    "unit": "A"
+  },
+  {
+    "timestamp": "2024-06-10T08:08:19",
+    "device_id": "CURR100",
+    "value": 24.98,
+    "unit": "A"
+  }
+]

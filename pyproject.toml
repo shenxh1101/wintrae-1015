@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sensor-check"
+version = "1.0.0"
+description = "工业互联网传感器采集文件批量检查工具"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Industrial IoT Team"}
+]
+keywords = ["industrial", "iot", "sensor", "data-quality", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Manufacturing",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "pandas>=1.3.0",
+    "numpy>=1.21.0",
+    "click>=8.0.0",
+    "tqdm>=4.62.0",
+    "pyyaml>=5.4.0",
+    "openpyxl>=3.0.0",
+]
+
+[project.scripts]
+sensor-check = "sensor_check.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=3.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sensor_check*"]
